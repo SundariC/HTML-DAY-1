@@ -1,0 +1,46 @@
+Document Structure:
+<!DOCTYPE html>: Declares the document type and version of HTML.
+<html>: The root element of an HTML page.
+<head>: Contains metadata about the HTML document.
+<title>: Defines the title of the document, displayed in the browser tab.
+<body>: Contains the visible page content.
+Text Content:
+<h1> to <h6>: Defines headings of different levels (1 being the largest, 6 the smallest).
+<p>: Defines a paragraph.
+<br>: Inserts a single line break.
+<hr>: Represents a thematic break (often displayed as a horizontal line).
+<strong>: Defines important text (usually displayed as bold).
+<em>: Defines emphasized text (usually displayed as italic).
+<b>: Defines bold text, without conveying extra importance.
+<i>: Defines italic text, without conveying extra importance.
+<span>: An inline container for styling or scripting.
+<div>: A block-level container for grouping content.
+Links and Images:
+<a>: Defines a hyperlink and <img>: Embeds an image.
+Lists:
+<ul>: Defines an unordered (bulleted) list.
+<ol>: Defines an ordered (numbered) list.
+<li>: Defines a list item within <ul> or <ol>.
+<dl>: Defines a description list.
+<dt>: Defines a term in a description list.
+<dd>: Describes the term in a description list.
+Tables:
+<table>: Defines a table, <tr>: Defines a table row, <th>: Defines a table header cell, <td>: Defines a table data cell, and <caption>: Defines a caption for a table.
+Forms:
+<form>: Defines an HTML form for user input.
+<input>: Defines an input field (e.g., text, password, checkbox).
+<textarea>: Defines a multi-line text input control.
+<button>: Defines a clickable button.
+<label>: Defines a label for an <input> element.
+<select>: Defines a drop-down list.
+<option>: Defines an option in a <select> list.
+Semantic Elements (HTML5):
+<header>: Represents introductory content for a document or section.
+<nav>: Defines a set of navigation links.
+<main>: Represents the dominant content of the <body>.
+<article>: Defines independent, self-contained content.
+<section>: Defines a section in a document.
+<aside>: Defines content aside from the main content.
+<footer>: Represents footer content for a document or section.
+<figure>: Represents self-contained content, often with a caption.
+<figcaption>: Defines a caption for a <figure> element.
